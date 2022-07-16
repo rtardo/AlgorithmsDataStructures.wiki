@@ -1,6 +1,6 @@
 # Insertion Sort Exercise
 
-## _This is a Patika.dev exercise._
+## _This is a patika.dev exercise._
 
 ## 1 - Sort the array [22,27,16,2,18,6] using insertion sort.
 
