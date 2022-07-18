@@ -2,7 +2,7 @@
 
 ## _This is a patika.dev exercise._
 
-## 1 - Show all steps of Insertion Sort on the [16,21,11,8,12,22].
+## 1 - Show all steps of Merge Sort on the [16,21,11,8,12,22].
 
 * [16,21,11,8,12,22]
 * [16,21,11]---[8,12,22]
